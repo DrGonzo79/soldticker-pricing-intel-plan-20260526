@@ -1,0 +1,11 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local/dev
+.env
+.env.*
+node_modules/
+dist/
+coverage/

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soldticker — TikTok Shop Sold-Price Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand"><span>▰</span> Soldticker</div><a href="docs/PRD.md">PRD</a><a href="docs/CEO_REVIEW.md">CEO Review</a><a href="research/notes.md">Research</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">TikTok Shop pricing cockpit</p>
+        <h1>Stop pricing from vibes. See the price band that actually moves comparable products.</h1>
+        <p class="sub">A Chrome extension and dashboard for TikTok Shop sellers: recent price bands, velocity proxies, competitor alerts, and margin-safe price tests.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View prototype</a><a class="button ghost" href="docs/OFFICE_HOURS.md">Read diagnostic</a></div>
+      </div>
+      <aside class="extension-card">
+        <div class="browser-bar"><span></span><span></span><span></span><strong>Extension popup</strong></div>
+        <h3>Wireless Earbuds X12</h3>
+        <p class="muted">Matched 18 comparable SKUs · 84% confidence</p>
+        <div class="price-band"><span>$21.99</span><div><i style="left:18%"></i><i style="left:58%"></i><i style="left:82%"></i></div><span>$29.99</span></div>
+        <div class="recommendation"><b>Test price:</b> $24.99<br><small>Estimated margin +9.8% vs $22.99 with moderate conversion risk.</small></div>
+        <button>Save competitor watchlist</button>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div><strong>9/10</strong><span>Opportunity</span></div>
+      <div><strong>9/10</strong><span>Problem pain</span></div>
+      <div><strong>8/10</strong><span>Feasibility</span></div>
+      <div><strong>$1M-$10M</strong><span>ARR potential</span></div>
+    </section>
+
+    <section id="dashboard" class="dashboard">
+      <div class="section-head"><p class="eyebrow">Sample seller dashboard</p><h2>Today’s pricing decisions</h2></div>
+      <div class="dash-grid">
+        <div class="panel wide">
+          <div class="panel-title"><h3>SKU intelligence</h3><span>Last 30 days</span></div>
+          <table>
+            <thead><tr><th>SKU</th><th>Current</th><th>Observed band</th><th>Velocity</th><th>Recommendation</th></tr></thead>
+            <tbody id="skuRows"></tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Competitor alerts</h3>
+          <ul class="alerts">
+            <li><b>GlowPod Mini</b> dropped from $27.99 to $24.99 and gained velocity.</li>
+            <li><b>FitMist Bottle</b> coupon frequency doubled this week.</li>
+            <li><b>DeskVac Pro</b> Amazon price still supports higher TikTok bundle.</li>
+          </ul>
+        </div>
+        <div class="panel visual">
+          <h3>Price/velocity mockup</h3>
+          <div class="chart" aria-label="Mock price velocity chart"><span style="height:42%"></span><span style="height:55%"></span><span style="height:78%"></span><span style="height:64%"></span><span style="height:86%"></span><span style="height:72%"></span></div>
+          <p class="muted">Velocity peaked around $24.99; margin floor is $21.20.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div class="section-head"><p class="eyebrow">Core workflow</p><h2>From product page to confident price test</h2></div>
+      <ol>
+        <li><b>Capture context</b><span>Extension reads public product title, category, image, and visible price.</span></li>
+        <li><b>Match comps</b><span>Catalog groups similar SKUs using attributes, images, and price neighborhoods.</span></li>
+        <li><b>Show evidence</b><span>Seller sees price bands, velocity proxies, promo frequency, confidence, and source trails.</span></li>
+        <li><b>Run test</b><span>Soldticker suggests margin-aware price experiments and watches competitor moves.</span></li>
+      </ol>
+    </section>
+
+    <section class="pricing">
+      <div class="section-head"><p class="eyebrow">Offer ladder</p><h2>Start free, monetize high-frequency pricing pain</h2></div>
+      <div class="cards">
+        <div><h3>Free Calculator</h3><p>10 price checks for sellers validating the extension.</p><strong>$0</strong></div>
+        <div class="featured"><h3>Basic</h3><p>100 lookups, saved reports, TikTok-first benchmarks.</p><strong>$29/mo</strong></div>
+        <div><h3>Pro</h3><p>Historical trends, alerts, AI price experiments, bulk scans.</p><strong>$59/mo</strong></div>
+        <div><h3>Agency</h3><p>Multi-client dashboards, exports, higher limits, branded reports.</p><strong>$199+/mo</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Planning prototype generated from public/summarized Idea of the Day research. Not business or investment advice.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
